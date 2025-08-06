@@ -4,9 +4,9 @@ This project implements a 3-tier web application architecture to manage file sto
 
 ## 🧱 Architecture Overview
 
-1. **Presentation Layer** – HTML/CSS/JavaScript interface
-2. **Application Layer** – Flask/Python-based API server
-3. **Data Layer** – File system with optional DB or S3 integration
+1. **Presentation Layer** – HTML/CSS/JavaScript interface.
+2. **Application Layer** – Flask/Python-based API server.
+3. **Data Layer** – File system with optional DB or S3 integration.
 
 ## 🔧 Features
 - Upload, view, and download files via browser
